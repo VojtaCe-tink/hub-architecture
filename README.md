@@ -9,7 +9,7 @@ This repository is a public write-up, not the full source. The real system is ti
 and private data, so it stays private. Here you find the architecture, the safety rules, the test
 method and three small code samples rewritten into a generic form, with their own tests.
 
-Demo video (90 s, English): https://youtu.be/cEZlavTe3Wg
+Demo video (90 s, English): https://youtu.be/BRHKnf70jbI
 
 ## My role
 
